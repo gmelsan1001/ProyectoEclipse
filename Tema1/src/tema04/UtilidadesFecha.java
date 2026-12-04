@@ -40,4 +40,9 @@ public class UtilidadesFecha {
 		}
 		return diaSemana;
 	}
+	// Obtener el mes del año --> Enero, Febrero...
+	public static void getMesDelAnio (Date fecha) {
+		String MesAnio = "";
+		SimpleDateFormat sdf = new SimpleDateFormat("M");
+	}
 }

@@ -50,6 +50,7 @@ public class Rectangulo {
 	/**
 	 * @return the ancho
 	 */
+	
 	public Integer getAncho() {
 		return ancho;
 	}
@@ -70,7 +71,6 @@ public class Rectangulo {
 
 	/**
 	 * Calcula el área de un objeto rectángulo
-	 * 
 	 * @return area
 	 */
 	public int getArea() {
@@ -80,7 +80,7 @@ public class Rectangulo {
 
 	// Métodos heredados equals toString
 	public boolean equals(Rectangulo r) {
-		boolean equal = this.pInicial.equals(r.pInicial) && this.ancho.equals(r.ancho) && this.alto.equals(r.alto);
+		boolean equal = this.pInicial.equals(r.pInicial) && this.ancho.equals(r.ancho) && this.alto.equals(r.alto); //this.getArea() == r.getArea();
 		return equal;
 	}
 	
